@@ -1,0 +1,1 @@
+*Visitez le site de **[Microsoft](https://microsoft.com)**, partenaire de ma réussite**.*
